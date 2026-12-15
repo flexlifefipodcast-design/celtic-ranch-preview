@@ -1,0 +1,266 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>The Celtic Ranch · Weston, MO — Irish Shop & The Whiskey Snug (Sample Redesign)</title>
+<meta name="description" content="A little bit of Ireland in historic Weston, Missouri. Celtic Ranchwear, Irish knitwear, Hanna Hats, Celtic jewelry and The Whiskey Snug with 1,100+ whiskeys.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* All styles scoped under .cr-sample so the main section can paste into a Squarespace Code Block */
+html,body{margin:0;background:#0d1210}
+.cr-sample{--emerald:#0B4A35;--forest:#0F2E22;--deep:#08201A;--obsidian:#0d1210;--slate:#1b2422;--amber:#C9832A;--gold:#E0B252;--white:#FFFFFF;--mist:rgba(255,255,255,.72);
+ font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--white);background:var(--obsidian);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.cr-sample *{box-sizing:border-box}
+.cr-sample a{color:inherit;text-decoration:none}
+.cr-sample h1,.cr-sample h2,.cr-sample h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;margin:0;line-height:1.08;letter-spacing:.2px}
+.cr-sample .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.cr-sample .eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.cr-sample .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
+.cr-sample .btn:hover{transform:translateY(-2px)}
+.cr-sample .btn-gold{background:linear-gradient(135deg,var(--gold),var(--amber));color:#0d1210;box-shadow:0 10px 30px rgba(201,131,42,.35)}
+.cr-sample .btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;backdrop-filter:blur(6px);background:rgba(8,32,26,.25)}
+.cr-sample .btn-ghost:hover{background:#fff;color:var(--deep)}
+/* nav */
+.cr-sample nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,padding .3s;padding:18px 0}
+.cr-sample nav.solid{background:rgba(8,32,26,.94);backdrop-filter:blur(10px);padding:10px 0;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.cr-sample nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cr-sample .logo{font-family:"DM Serif Display",serif;font-size:26px;display:flex;align-items:center;gap:10px}
+.cr-sample .logo svg{width:30px;height:30px}
+.cr-sample nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+.cr-sample nav ul a{opacity:.88}.cr-sample nav ul a:hover{opacity:1;color:var(--gold)}
+.cr-sample .navcta{padding:10px 18px;font-size:13px}
+/* hero */
+.cr-sample .hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:flex-end;overflow:hidden}
+.cr-sample .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cr-sample .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,32,26,.55) 0%,rgba(8,32,26,.05) 35%,rgba(13,18,16,.35) 60%,rgba(13,18,16,.95) 100%)}
+.cr-sample .hero .wrap{position:relative;z-index:2;padding-bottom:12vh;width:100%}
+.cr-sample .hero h1{font-size:clamp(44px,7vw,104px);max-width:12ch;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.cr-sample .hero h1 em{color:var(--gold);font-style:italic}
+.cr-sample .hero p.lead{font-size:clamp(17px,1.6vw,21px);max-width:560px;color:var(--mist);margin:20px 0 34px}
+.cr-sample .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.cr-sample .sound{position:absolute;z-index:3;right:28px;bottom:32px;display:flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;background:rgba(8,32,26,.7);border:1px solid rgba(224,178,82,.6);color:#fff;font:600 13px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.cr-sample .sound .bars{display:flex;gap:3px;align-items:flex-end;height:14px}
+.cr-sample .sound .bars i{width:3px;background:var(--gold);height:4px;border-radius:2px}
+.cr-sample .sound.on .bars i{animation:eq 0.9s infinite ease-in-out}
+.cr-sample .sound.on .bars i:nth-child(2){animation-delay:.2s}.cr-sample .sound.on .bars i:nth-child(3){animation-delay:.4s}.cr-sample .sound.on .bars i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+.cr-sample .ribbon{background:var(--emerald);border-top:1px solid rgba(224,178,82,.35);border-bottom:1px solid rgba(224,178,82,.35);overflow:hidden;white-space:nowrap}
+.cr-sample .ribbon div{display:inline-block;padding:16px 0;animation:scroll 38s linear infinite;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+.cr-sample .ribbon span{margin:0 26px}.cr-sample .ribbon b{color:var(--gold)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections */
+.cr-sample section{padding:120px 0;position:relative}
+.cr-sample .sh{max-width:760px;margin-bottom:56px}
+.cr-sample .sh h2{font-size:clamp(36px,4.6vw,62px);margin:14px 0 18px}
+.cr-sample .sh p{color:var(--mist);font-size:18px;margin:0}
+.cr-sample .story{background:radial-gradient(1200px 600px at 85% 10%,rgba(11,74,53,.55),transparent),var(--obsidian)}
+.cr-sample .story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.cr-sample .story-img{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.cr-sample .story-img img{width:100%;height:100%;object-fit:cover}
+.cr-sample .story-img .badge{position:absolute;left:22px;bottom:22px;background:rgba(8,32,26,.88);border:1px solid var(--gold);padding:16px 20px;border-radius:14px}
+.cr-sample .badge b{font-family:"DM Serif Display",serif;font-size:34px;color:var(--gold);display:block;line-height:1}
+.cr-sample .story p{color:var(--mist);font-size:17px}
+.cr-sample .quote{font-family:"DM Serif Display",serif;font-style:italic;font-size:26px;color:#fff;border-left:3px solid var(--gold);padding-left:22px;margin:30px 0}
+.cr-sample .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.cr-sample .timeline div{background:var(--slate);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:16px}
+.cr-sample .timeline b{color:var(--gold);font-family:"DM Serif Display",serif;font-size:24px;display:block}
+.cr-sample .timeline span{font-size:13px;color:var(--mist);line-height:1.4;display:block}
+/* shop */
+.cr-sample .shop{background:linear-gradient(180deg,var(--deep),var(--forest))}
+.cr-sample .tabs{display:flex;gap:10px;margin-bottom:30px;flex-wrap:wrap}
+.cr-sample .tabs h3{font-size:30px;margin-right:auto}
+.cr-sample .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.cr-sample .grid.g3{grid-template-columns:repeat(3,1fr)}
+.cr-sample .card{background:var(--slate);border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.07);transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+.cr-sample .card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.45);border-color:rgba(224,178,82,.6)}
+.cr-sample .ph{position:relative;aspect-ratio:1/1;background:#fff;overflow:hidden}
+.cr-sample .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cr-sample .card:hover .ph img{transform:scale(1.06)}
+.cr-sample .tag{position:absolute;top:14px;left:14px;background:var(--emerald);color:#fff;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+.cr-sample .tag.sale{background:var(--amber);color:#0d1210}
+.cr-sample .cb{padding:18px 18px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cr-sample .cb h4{margin:0;font-size:16px;font-weight:600;line-height:1.35}
+.cr-sample .pr{margin:0;font-size:18px;font-weight:700;color:var(--gold)}
+.cr-sample .pr s{color:rgba(255,255,255,.45);font-weight:500;font-size:14px;margin-left:4px}
+.cr-sample .pr em{font-style:normal;font-size:12px;background:rgba(224,178,82,.15);color:var(--gold);padding:3px 8px;border-radius:999px;margin-left:6px}
+.cr-sample .go{margin-top:auto;font-size:13px;font-weight:600;opacity:.75;padding-top:8px}
+.cr-sample .spacer{height:70px}
+.cr-sample .lifestyle{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:70px 0}
+.cr-sample .lifestyle figure{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/10}
+.cr-sample .lifestyle img{width:100%;height:100%;object-fit:cover}
+.cr-sample .lifestyle figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 22px;background:linear-gradient(transparent,rgba(8,20,16,.92));font-family:"DM Serif Display",serif;font-size:26px}
+.cr-sample .lifestyle figcaption small{display:block;font-family:Inter,sans-serif;font-size:14px;color:var(--mist)}
+.cr-sample .cats{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.cr-sample .cats a{padding:12px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-size:14px;font-weight:500;transition:.2s}
+.cr-sample .cats a:hover{background:var(--gold);color:#0d1210;border-color:var(--gold)}
+/* snug */
+.cr-sample .snug{background:#0a0e0c;overflow:hidden}
+.cr-sample .snug .bg{position:absolute;inset:0;background:url(assets/s_lower.jpg) center/cover;opacity:.22;filter:saturate(1.2)}
+.cr-sample .snug .wrap{position:relative}
+.cr-sample .snug-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.cr-sample .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0}
+.cr-sample .stats div{border:1px solid rgba(224,178,82,.45);border-radius:16px;padding:20px;background:rgba(8,32,26,.55)}
+.cr-sample .stats b{font-family:"DM Serif Display",serif;font-size:38px;color:var(--gold);display:block;line-height:1}
+.cr-sample .stats span{font-size:13px;color:var(--mist)}
+.cr-sample .snug ul.feat{list-style:none;padding:0;margin:0 0 34px;display:grid;gap:14px}
+.cr-sample .snug ul.feat li{display:flex;gap:14px;color:var(--mist)}
+.cr-sample .snug ul.feat li b{color:#fff}
+.cr-sample .snug ul.feat li:before{content:"";flex:0 0 10px;height:10px;margin-top:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+.cr-sample .mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 240px;gap:14px}
+.cr-sample .mosaic img,.cr-sample .mosaic video{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.cr-sample .mosaic .tall{grid-row:span 2}
+.cr-sample .fine{font-size:13px;color:rgba(255,255,255,.55);margin-top:16px}
+/* reviews */
+.cr-sample .reviews{background:var(--emerald)}
+.cr-sample .rv{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cr-sample .rv blockquote{margin:0;background:rgba(8,32,26,.55);border-radius:18px;padding:28px;border:1px solid rgba(255,255,255,.12)}
+.cr-sample .rv .st{color:var(--gold);letter-spacing:3px}
+.cr-sample .rv p{font-family:"DM Serif Display",serif;font-size:21px;line-height:1.35;margin:12px 0}
+.cr-sample .rv cite{font-style:normal;font-size:14px;color:var(--mist)}
+/* visit */
+.cr-sample .visit{background:linear-gradient(180deg,var(--obsidian),var(--deep))}
+.cr-sample .visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.cr-sample .vcard{background:var(--slate);border-radius:22px;padding:38px;border:1px solid rgba(255,255,255,.08)}
+.cr-sample .hours{width:100%;border-collapse:collapse;margin:18px 0 6px}
+.cr-sample .hours td{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px}
+.cr-sample .hours td:last-child{text-align:right;color:var(--gold);font-weight:600}
+.cr-sample .vcard h3{font-size:30px}
+.cr-sample .contact{display:grid;gap:14px;margin-top:24px;font-size:16px}
+.cr-sample .contact a:hover{color:var(--gold)}
+.cr-sample .map{border-radius:22px;overflow:hidden;min-height:420px;border:1px solid rgba(255,255,255,.08)}
+
+.cr-sample .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.cr-sample .perks div{padding:22px;border-radius:16px;background:rgba(11,74,53,.45);border:1px solid rgba(224,178,82,.3);font-size:14px;color:var(--mist)}
+.cr-sample .perks b{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.cr-sample footer{background:#070b09;padding:60px 0 40px;border-top:1px solid rgba(224,178,82,.25)}
+.cr-sample footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+.cr-sample footer .soc{display:flex;gap:12px}
+.cr-sample footer .soc a{padding:10px 16px;border:1px solid rgba(255,255,255,.2);border-radius:999px;font-size:13px}
+.cr-sample footer .soc a:hover{border-color:var(--gold);color:var(--gold)}
+.cr-sample footer small{color:rgba(255,255,255,.5)}
+.cr-sample .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.cr-sample .reveal.in{opacity:1;transform:none}
+@media (max-width:1000px){.cr-sample nav ul{display:none}.cr-sample .grid{grid-template-columns:repeat(2,1fr)}.cr-sample .grid.g3{grid-template-columns:repeat(2,1fr)}.cr-sample .story-grid,.cr-sample .snug-grid,.cr-sample .visit-grid{grid-template-columns:1fr;gap:40px}.cr-sample .rv{grid-template-columns:1fr}.cr-sample .timeline{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cr-sample section{padding:80px 0}.cr-sample .wrap{padding:0 20px}.cr-sample .grid,.cr-sample .grid.g3{grid-template-columns:1fr 1fr;gap:12px}.cr-sample .cb{padding:12px}.cr-sample .cb h4{font-size:13.5px}.cr-sample .pr{font-size:15px}.cr-sample .pr em{display:none}.cr-sample .lifestyle{grid-template-columns:1fr}.cr-sample .stats{grid-template-columns:repeat(3,1fr);gap:8px}.cr-sample .stats div{padding:14px 10px}.cr-sample .stats b{font-size:26px}.cr-sample .mosaic{grid-template-rows:180px 180px}.cr-sample .perks{grid-template-columns:1fr}.cr-sample .sound{right:16px;bottom:18px}.cr-sample .hero .wrap{padding-bottom:110px}.cr-sample .btn{padding:14px 22px}.cr-sample .navcta{display:none}.cr-sample .vcard{padding:26px}}
+</style></head><body>
+<div class="cr-sample">
+<nav id="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg viewBox="0 0 40 40" fill="none" stroke="#E0B252" stroke-width="2.2"><path d="M20 4c5 6 5 10 0 16-5-6-5-10 0-16zM36 20c-6 5-10 5-16 0 6-5 10-5 16 0zM20 36c-5-6-5-10 0-16 5 6 5 10 0 16zM4 20c6-5 10-5 16 0-6 5-10 5-16 0z"/><circle cx="20" cy="20" r="17" stroke-opacity=".5"/></svg>The Celtic Ranch</a>
+ <ul><li><a href="#story">Our Story</a></li><li><a href="#shop">Shop</a></li><li><a href="#snug">The Whiskey Snug</a></li><li><a href="#visit">Visit Weston</a></li></ul>
+ <a class="btn btn-gold navcta" href="https://celticranch.com" target="_blank" rel="noopener">Shop Online</a>
+</div></nav>
+
+<header class="hero" id="top">
+ <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="assets/hero_poster.jpg"><source src="assets/hero_web.mp4" type="video/mp4"></video>
+ <div class="wrap">
+  <div class="eyebrow">Historic Downtown Weston, Missouri · Since 2005</div>
+  <h1 style="margin-top:16px">A little bit of <em>Ireland</em>, right on Main Street.</h1>
+  <p class="lead">Grandfather shirts and Hanna caps up front. Over 1,100 whiskeys behind the barn door. Come for a browse, stay for a dram — sláinte!</p>
+  <div class="ctas"><a class="btn btn-gold" href="#shop">Explore the Shop →</a><a class="btn btn-ghost" href="#snug">Visit the Whiskey Snug</a></div>
+ </div>
+ <button class="sound" id="soundBtn" aria-label="Toggle music"><span class="bars"><i></i><i></i><i></i><i></i></span><span id="soundTxt">Play the music</span></button>
+</header>
+
+<div class="ribbon"><div><span>Open <b>7 days</b> a week</span><span>☘</span><span>Free U.S. shipping on <b>$150+</b></span><span>☘</span><span><b>1,100+</b> whiskeys by the bottle &amp; pour</span><span>☘</span><span>Live music <b>every Friday</b> · Upper Snug</span><span>☘</span><span>Hassle-free returns</span><span>☘</span><span>Open <b>7 days</b> a week</span><span>☘</span><span>Free U.S. shipping on <b>$150+</b></span><span>☘</span><span><b>1,100+</b> whiskeys by the bottle &amp; pour</span><span>☘</span><span>Live music <b>every Friday</b> · Upper Snug</span><span>☘</span><span>Hassle-free returns</span><span>☘</span></div></div>
+
+<section class="story" id="story"><div class="wrap story-grid">
+ <div class="story-img reveal"><img src="assets/life_f2.jpg" alt="A shopper tipping a patchwork Hanna cap inside a cozy Irish shop"><div class="badge"><b>2005</b><span style="font-size:13px;color:rgba(255,255,255,.75)">Opened by Terry Kast in historic Weston</span></div></div>
+ <div class="reveal">
+  <div class="eyebrow">Our Story &amp; Heritage</div>
+  <h2 style="font-size:clamp(36px,4.4vw,58px);margin:14px 0 22px">The store <em style="color:#E0B252">is</em> the destination.</h2>
+  <p>In 2005, Terry Kast opened The Celtic Ranch in historic Weston — just 40 minutes from downtown Kansas City — inspired by the rich beauty of Celtic and Irish history with a rustic twist of backroad country. It began with traditional collarless Grandfather shirts, and the <b>Celtic Ranchwear</b> collection was born.</p>
+  <p>Today the little shop on the street is packed with the most beloved Irish brands: Mucros Weavers hats, scarves and handbags, the unique Hanna patch caps, luxury jewelry from Shanore, Solvar and ANU Celtic, the treasure-filled <b>Galway Room</b>, pantry snacks from Ireland — and, through the barn door at the back, <b>The Whiskey Snug</b>.</p>
+  <div class="quote">“When you feed your spirit, things around you will grow.” <span style="display:block;font-family:Inter,sans-serif;font-style:normal;font-size:14px;color:#E0B252;margin-top:8px">— Terry Kast, founder</span></div>
+  <div class="timeline">
+   <div><b>2005</b><span>Terry Kast opens The Celtic Ranch</span></div>
+   <div><b>2018</b><span>The Whiskey Snug debuts; the Upper Snug follows that fall</span></div>
+   <div><b>2021</b><span>Upper Snug renovated for expanded seating</span></div>
+   <div><b>2023</b><span>Cara Welliver &amp; Renz Pros carry the legacy forward</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="shop" id="shop"><div class="wrap">
+ <div class="sh reveal"><div class="eyebrow">Featured Clothing &amp; Current Sales</div><h2>Dressed for the hills of Donegal — and Main Street, Weston.</h2><p>Hand-picked Irish and Celtic style, from our own Celtic Ranchwear Grandfather shirts to caps woven in Ireland. Prices shown are live from celticranch.com.</p></div>
+ <div class="tabs reveal"><h3>On Sale Now</h3><a class="btn btn-ghost" style="padding:10px 18px;font-size:13px" href="https://celticranch.com/collections/clearance" target="_blank" rel="noopener">See all clearance →</a></div>
+ <div class="grid reveal"><a class="card" href="https://celticranch.com/products/celtic-ranchwear-womens-wool-blend-jacket" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_wooljacket.jpg" alt="Celtic Ranchwear Women's Wool Blend Jacket" loading="lazy"><span class="tag sale">Clearance</span></div><div class="cb"><h4>Celtic Ranchwear Women's Wool Blend Jacket</h4><p class="pr">$39.99 <s>$119.00</s> <em>Save 66%</em></p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/celtic-ranchwear-mens-shamrock-shirt" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_shamrock.jpg" alt="Celtic Ranchwear Men's Shamrock Shirt" loading="lazy"><span class="tag sale">Clearance</span></div><div class="cb"><h4>Celtic Ranchwear Men's Shamrock Shirt</h4><p class="pr">$24.99 <s>$54.99</s> <em>Save 55%</em></p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/celtic-ranchwear-womens-lined-poncho-cape" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_ponchocape.jpg" alt="Celtic Ranchwear Women's Lined Poncho Cape" loading="lazy"><span class="tag sale">Clearance</span></div><div class="cb"><h4>Celtic Ranchwear Women's Lined Poncho Cape</h4><p class="pr">$34.99 <s>$79.99</s> <em>Save 56%</em></p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/y-necklet-disc-tree-of-life-silver-pendant" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_connemara.jpg" alt="Connemara Marble & Silver Tree of Life Pendant" loading="lazy"><span class="tag sale">Clearance</span></div><div class="cb"><h4>Connemara Marble & Silver Tree of Life Pendant</h4><p class="pr">$69.99 <s>$99.99</s> <em>Save 30%</em></p><span class="go">Shop now →</span></div></a></div>
+ <div class="lifestyle reveal">
+  <figure><img src="assets/life_f3.jpg" alt="Woman twirling in a green cable-knit poncho in the shop" loading="lazy"><figcaption>Knitwear made for twirling<small>Sweaters, wraps &amp; ponchos for her</small></figcaption></figure>
+  <figure><img src="assets/life_f6.jpg" alt="Friday night live music and a fun jig in the Upper Snug" loading="lazy"><figcaption>Shamrocks optional. Fun required.<small>Celtic Ranchwear shirts &amp; vests for him</small></figcaption></figure>
+ </div>
+ <div class="tabs reveal"><h3>Shop the Look</h3><a class="btn btn-ghost" style="padding:10px 18px;font-size:13px" href="https://celticranch.com/collections/celtic-ranchwear-grandfather-shirts" target="_blank" rel="noopener">Grandfather Shirts →</a></div>
+ <div class="grid g3 reveal"><a class="card" href="https://celticranch.com/products/celtic-ranchwear-flannel-shirt" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_flannel.jpg" alt="Celtic Ranchwear Flannel Grandfather Shirt" loading="lazy"><span class="tag">House Brand</span></div><div class="cb"><h4>Celtic Ranchwear Flannel Grandfather Shirt</h4><p class="pr">$54.99</p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/hanna-donegal-touring-cap-linen-patchwork" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_hanna.jpg" alt="Hanna Hats Donegal Touring Cap Linen – Patchwork" loading="lazy"><span class="tag">Made in Donegal</span></div><div class="cb"><h4>Hanna Hats Donegal Touring Cap Linen – Patchwork</h4><p class="pr">$94.95</p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/cowl-neck-button-poncho" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_poncho.jpg" alt="Women's Merino Wool Cowl Neck Button Poncho" loading="lazy"><span class="tag">Knitwear</span></div><div class="cb"><h4>Women's Merino Wool Cowl Neck Button Poncho</h4><p class="pr">$129.99</p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/killarney-pub-cap" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_pubcap.jpg" alt="Mucros Weavers Men's Killarney Irish Pub Cap" loading="lazy"><span class="tag">Mucros Weavers</span></div><div class="cb"><h4>Mucros Weavers Men's Killarney Irish Pub Cap</h4><p class="pr">$59.99</p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/celtic-ranchwear-100-cotton-collarless-grandfather-shirt" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_grandfather.jpg" alt="Celtic Ranchwear 100% Cotton Collarless Grandfather Shirt" loading="lazy"><span class="tag">The Original</span></div><div class="cb"><h4>Celtic Ranchwear 100% Cotton Collarless Grandfather Shirt</h4><p class="pr">$52.99</p><span class="go">Shop now →</span></div></a><a class="card" href="https://celticranch.com/products/whiskey-snug-tasting-journal" target="_blank" rel="noopener"><div class="ph"><img src="assets/p_journal.jpg" alt="Wooden Etched Official Whiskey Snug Tasting Journal" loading="lazy"><span class="tag">Snug Exclusive</span></div><div class="cb"><h4>Wooden Etched Official Whiskey Snug Tasting Journal</h4><p class="pr">$34.99</p><span class="go">Shop now →</span></div></a></div>
+ <div class="cats reveal"><a href="https://celticranch.com/collections/mens-irish-hats" target="_blank" rel="noopener">Men's Irish Hats</a><a href="https://celticranch.com/collections/womens-sweaters-cardigans" target="_blank" rel="noopener">Women's Sweaters</a><a href="https://celticranch.com/collections/womens-irish-wraps-ponchos" target="_blank" rel="noopener">Wraps & Ponchos</a><a href="https://celticranch.com/collections/connemara-marble" target="_blank" rel="noopener">Connemara Marble</a><a href="https://celticranch.com/collections/shanore-irish-jewelry" target="_blank" rel="noopener">Shanore Jewelry</a><a href="https://celticranch.com/collections/hand-bags" target="_blank" rel="noopener">Handbags & Purses</a><a href="https://celticranch.com/collections/whiskey-gifts" target="_blank" rel="noopener">Whiskey Gifts</a><a href="https://celticranch.com/collections/guinness" target="_blank" rel="noopener">Guinness®</a><a href="https://celticranch.com/collections/christmas-gifts" target="_blank" rel="noopener">Christmas Gifts</a></div>
+</div></section>
+
+<section class="snug" id="snug"><div class="bg"></div><div class="wrap snug-grid">
+ <div class="reveal">
+  <div class="eyebrow">Past the barn door</div>
+  <h2 style="font-size:clamp(40px,5vw,68px);margin:14px 0 20px">The Whiskey Snug</h2>
+  <p style="color:rgba(255,255,255,.78);font-size:18px">Kansas City’s premier whiskey tasting lounge hides at the back of the shop. What began as a table with a dozen Irish whiskeys is now one of the widest selections in the Midwest — a spirited journey of the <em>uisce beatha</em>, the “water of life.”</p>
+  <div class="stats"><div><b>1,100+</b><span>whiskeys by the bottle &amp; pour</span></div><div><b>2</b><span>levels: Lower &amp; Upper Snug</span></div><div><b>Fri</b><span>live music, 6–8 PM, no cover</span></div></div>
+  <ul class="feat">
+   <li><span><b>The Lower Snug</b> — floor-to-ceiling bottles from Ireland, Scotland, America and beyond. Sample a pour, then take a bottle home.</span></li>
+   <li><span><b>The Upper Snug</b> — up the spiral staircase for flights, classic cocktails, gin &amp; tonics and a proper Guinness.</span></li>
+   <li><span><b>Snug Club</b> — tasting glass, the official tasting journal, free monthly pours, discounted liquor and members-only speakeasy invites.</span></li>
+  </ul>
+  <div class="ctas"><a class="btn btn-gold" href="https://whiskeysnug.com/book-a-table" target="_blank" rel="noopener">Book a Table →</a><a class="btn btn-ghost" href="https://whiskeysnug.com/membership" target="_blank" rel="noopener">Join the Snug Club</a></div>
+  <p class="fine">21+ only in both levels of the Snug · Pours served by the one-ounce · Upper Snug is first come, first served Oct 31 – Dec 31.</p>
+ </div>
+ <div class="mosaic reveal">
+  <img class="tall" src="assets/life_f4.jpg" alt="Friends toasting with Glencairn glasses in the Snug" loading="lazy">
+  <img src="assets/s_upper.jpg" alt="The Upper Snug" loading="lazy">
+  <img src="assets/s_glencairn.jpg" alt="A pour of whiskey in a Glencairn glass" loading="lazy">
+ </div>
+</div></section>
+
+<section class="reviews"><div class="wrap">
+ <div class="sh reveal"><div class="eyebrow" style="color:#fff">What visitors say</div><h2>“A little bit of Ireland in the KC metro!”</h2></div>
+ <div class="rv reveal">
+  <blockquote><div class="st">★★★★★</div><p>Such a cool place to shop and sip!! Staff is awesome, helpful and full of knowledge. Inventory is amazing!!</p><cite>— Kerry O., Google review</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Incredible whiskey options and great clothing for fall and winter styles. The Celtic Ranch and Whiskey Snug help make Weston what it is.</p><cite>— Andrew R., Google review</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Best whiskey bar in the Midwest.</p><cite>— Ryan C., via whiskeysnug.com</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <div class="sh reveal"><div class="eyebrow">Visit the Store</div><h2>Make a day of it in historic Weston.</h2><p>40 minutes from downtown Kansas City and 20 minutes from MCI. Browse the shop up front, wander the Galway Room, then follow the glow to the Snug.</p></div>
+ <div class="visit-grid">
+  <div class="vcard reveal">
+   <h3>The Celtic Ranch &amp; Whiskey Snug</h3>
+   <p style="color:rgba(255,255,255,.75);margin:8px 0 0">404 Main Street · Weston, MO 64098 · Open 7 days a week</p>
+   <table class="hours">
+    <tr><td><b>Shop</b> · Sun – Thu</td><td>11 AM – 4 PM</td></tr>
+    <tr><td><b>Shop</b> · Friday</td><td>11 AM – 5 PM</td></tr>
+    <tr><td><b>Shop</b> · Saturday</td><td>10 AM – 6 PM</td></tr>
+    <tr><td><b>Whiskey Snug</b> · Sun – Thu</td><td>11 AM – 4 PM</td></tr>
+    <tr><td><b>Whiskey Snug</b> · Fri &amp; Sat</td><td>till 8 PM</td></tr>
+   </table>
+   <div class="contact">
+    <a href="tel:+18166402881">📞 816-640-2881</a>
+    <a href="mailto:hello@celticranch.com">✉️ hello@celticranch.com</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=404+Main+Street+Weston+MO+64098" target="_blank" rel="noopener">📍 Get directions</a>
+   </div>
+   <div class="ctas" style="margin-top:28px"><a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=404+Main+Street+Weston+MO+64098" target="_blank" rel="noopener">Plan Your Visit →</a><a class="btn btn-ghost" href="https://www.facebook.com/thecelticranch" target="_blank" rel="noopener">Follow on Facebook</a></div>
+  </div>
+  <a class="map reveal" href="https://www.google.com/maps/dir/?api=1&destination=404+Main+Street+Weston+MO+64098" target="_blank" rel="noopener" style="position:relative;display:block;background:url(assets/s_ws1.jpg) center/cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,32,26,.1),rgba(8,20,16,.9))"></span><span style="position:absolute;left:30px;right:30px;bottom:30px"><span class="eyebrow">Find us</span><span style="display:block;font-family:'DM Serif Display',serif;font-size:34px;line-height:1.1;margin:8px 0 14px">404 Main Street<br>Weston, Missouri</span><span class="btn btn-gold" style="padding:12px 22px;font-size:14px">Open in Google Maps →</span></span></a>
+ </div>
+ <div class="perks reveal">
+  <div><b>Free U.S. shipping</b>Spend $150+ online and it ships free.</div>
+  <div><b>Hassle-free returns</b>Free one-time returns &amp; exchanges on U.S. orders.</div>
+  <div><b>E-gift cards</b>The perfect gift from your favorite local Irish shop.</div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div><div class="logo" style="font-size:22px">The Celtic Ranch</div><small>404 Main Street, Weston, MO 64098 · 816-640-2881</small></div>
+ <div class="soc"><a href="https://www.facebook.com/thecelticranch" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/celticranch/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@thecelticranch" target="_blank" rel="noopener">TikTok</a><a href="https://whiskeysnug.com" target="_blank" rel="noopener">whiskeysnug.com</a></div>
+ <small>Sláinte! ☘ Sample redesign concept</small>
+</div></footer>
+</div>
+<script>
+(function(){var v=document.getElementById('heroVid'),b=document.getElementById('soundBtn'),t=document.getElementById('soundTxt');
+b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.volume=.8;v.currentTime=0;v.play();}b.classList.toggle('on',!v.muted);t.textContent=v.muted?'Play the music':'Mute music';});
+var n=document.getElementById('nav');addEventListener('scroll',function(){n.classList.toggle('solid',scrollY>60)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.cr-sample .reveal').forEach(function(el){io.observe(el)});})();
+</script>
+</body></html>
